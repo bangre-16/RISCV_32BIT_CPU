@@ -1,0 +1,17 @@
+//============================================================
+// Module Name : PC Adder
+// Project     : 32-bit RISC-V Processor
+// Description : Computes PC + 4
+//============================================================
+
+module pc_adder(
+
+    input  wire [31:0] pc,
+
+    output wire [31:0] pc_plus4
+
+);
+
+assign pc_plus4 = pc + 32'd4;
+
+endmodule

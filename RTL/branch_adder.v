@@ -1,0 +1,17 @@
+//============================================================
+// Module Name : Branch Adder
+// Description : Calculates Branch Target Address
+//============================================================
+
+module branch_adder(
+
+    input  wire [31:0] pc,
+    input  wire [31:0] immediate,
+
+    output wire [31:0] branch_address
+
+);
+
+assign branch_address = pc + immediate;
+
+endmodule

@@ -1,0 +1,64 @@
+#=========================
+# ModelSim
+#=========================
+
+work/
+transcript
+vsim.wlf
+modelsim.ini
+*.mpf
+*.mti
+*.bak
+*.log
+*.jou
+
+#=========================
+# Quartus Prime
+#=========================
+
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+
+*.qws
+*.smsg
+*.rpt
+*.summary
+*.pin
+*.sof
+*.pof
+*.jic
+*.cdf
+*.done
+*.chg
+*.eqn
+*.fit.*
+*.map.*
+*.sta.*
+*.asm.*
+*.flow.*
+*.qdf
+
+#=========================
+# OS Files
+#=========================
+
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+#=========================
+# VS Code
+#=========================
+
+.vscode/
+
+#=========================
+# Temporary Files
+#=========================
+
+*.tmp
+*.temp
+*.swp
+*.cache
